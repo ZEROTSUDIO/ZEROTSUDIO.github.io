@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Case Study: Heads-Up // Oracle — Zerotsudios</title>
+    <meta
+      name="description"
+      content="Technical case study of Heads-Up // Oracle, a zero-backend AI-powered 20-Questions browser party game with reactive SVG mascot and multi-provider BYOK routing by Zerotsudios."
+    />
+    <link rel="icon" type="image/svg+xml" href="/assets/zero-studios-icon-DDAo6JVO.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;900&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/main-46iUCkz5.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-QUnAcS2m.css">
+  </head>
+
+  <body class="antialiased">
+    <!-- Decorative print marks -->
+    <div aria-hidden="true" class="hidden sm:block">
+      <div class="print-mark" style="top:18px; left:18px;">
+        <div class="crosshair"></div>
+        <div class="mt-1">TRIM // SPEC.2026</div>
+      </div>
+      <div class="print-mark text-right" style="top:18px; right:18px;">
+        <div class="crosshair ml-auto"></div>
+        <div class="mt-1">CASE STUDY // BLEED</div>
+      </div>
+      <div class="print-mark" style="bottom:18px; left:18px;">
+        <div class="crosshair"></div>
+        <div class="mt-1">PARTY PROTOCOL // REV.05</div>
+      </div>
+      <div class="print-mark text-right" style="bottom:18px; right:18px;">
+        <div class="crosshair ml-auto"></div>
+        <div class="mt-1">ORACLE-ZERO V.05</div>
+      </div>
+    </div>
+
+    <!-- ══════════ NAVIGATION ══════════ -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-[var(--paper)] border-b-[1.5px] border-[var(--ink)]">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 md:px-10 py-3.5">
+        <!-- Brand Logo -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <span class="w-9 h-9 flex items-center justify-center border-[1.5px] border-[var(--ink)] bg-[var(--paper-dim)] transition-transform group-hover:rotate-45">
+            <img src="/assets/zero-studios-icon-DDAo6JVO.svg" alt="Zerotsudios Logo" class="w-6 h-6 object-contain" />
+          </span>
+          <span class="font-mono font-bold text-sm tracking-widest uppercase text-[var(--ink)]">
+            Zerotsudios<span class="text-[var(--purple)]">.</span>
+          </span>
+        </a>
+
+        <!-- Back Link -->
+        <a href="index.html#projects" class="btn-outline !py-2 !px-4 !text-xs font-mono">
+          ← Back to Projects
+        </a>
+      </div>
+    </header>
+
+    <main class="pt-20 pb-24">
+      <!-- ══════════ CASE STUDY HEADER ══════════ -->
+      <section class="max-w-6xl mx-auto px-6 md:px-10 pt-10 pb-16">
+        <span class="tag-blood text-xs font-mono uppercase font-bold tracking-wider mb-4 inline-block">
+          Case Study // Browser AI Game
+        </span>
+
+        <h1 class="font-display uppercase leading-[0.88] text-[clamp(2.6rem,7.5vw,5.5rem)]">
+          <span class="diag-word block text-[var(--ink)]">HEADS-UP</span>
+          <span class="diag-word block text-[var(--blood)]">ORACLE</span>
+        </h1>
+
+        <!-- Signature Title Bar -->
+        <div class="mt-6 mb-6">
+          <div class="title-bar shadow-[3px_3px_0_var(--ink)]">
+            <span class="title-bar-tag" style="background:var(--blood);">Project Spec</span>
+            <span class="title-bar-main text-lg sm:text-xl md:text-2xl">
+              Zero-Backend AI 20-Questions Party Game &amp; Reactive Mascot Engine
+            </span>
+          </div>
+        </div>
+
+        <p class="font-mono text-sm md:text-base max-w-2xl leading-relaxed text-[var(--ink-soft)] mt-4">
+          A browser-based 20-Questions / Hedbanz deduction game running directly on client-side Groq LPU and Google Gemini APIs with strict JSON guardrails, an expressive animated SVG mascot, and synthesized 8-bit Web Audio feedback.
+        </p>
+
+        <!-- Main Hero Image Frame -->
+        <div class="panel p-3 sm:p-4 mt-10 shadow-[10px_10px_0_var(--ink)]">
+          <div class="overflow-hidden border border-[var(--ink)] bg-[#F4F1FA]">
+            <img
+              src="/assets/headsup-main-CyQi6ZiH.png"
+              alt="Heads-Up // Oracle Main Play Stage"
+              class="w-full h-auto object-cover cursor-zoom-in"
+              data-lightbox
+              data-caption="FIG 01 // MAIN PLAY STAGE — ORACLE-ZERO REACTIVE AVATAR BOOTH, FOREHEAD CARD &amp; 20-QUESTION INTERROGATION CONSOLE"
+            />
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[var(--ink)] flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-[var(--ink-soft)]">
+            <span>FIG 01 // MAIN PLAY STAGE — ORACLE-ZERO REACTIVE AVATAR BOOTH, FOREHEAD CARD &amp; 20-QUESTION INTERROGATION CONSOLE</span>
+            <span class="font-bold text-[var(--purple)]">Click image to inspect ↗</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════ MAIN CASE STUDY BODY ══════════ -->
+      <section class="max-w-6xl mx-auto px-6 md:px-10">
+        <div class="grid lg:grid-cols-[1.85fr_1fr] gap-10 items-start">
+
+          <!-- Left Column: Detailed Technical Analysis -->
+          <div class="space-y-12">
+
+            <!-- Section 1: Executive Summary -->
+            <div class="panel p-8 shadow-[4px_4px_0_var(--ink)]">
+              <div class="flex items-center gap-3 mb-4 pb-3 border-b border-[var(--ink)]">
+                <span class="tag-blood text-xs font-mono font-bold uppercase">01 / Overview</span>
+                <h2 class="font-display uppercase text-2xl">Executive Summary</h2>
+              </div>
+              <p class="text-base leading-relaxed text-[var(--ink-soft)]">
+                <strong>Heads-Up // Oracle</strong> brings classic party-style 20-Questions ("Guess What's on Your Head" / Hedbanz) into a fast, single-player or pass-and-play browser arcade. A hidden identity is mounted onto the player's virtual forehead card, and the player gets 20 yes/no questions to deduce it while <strong>ORACLE-ZERO</strong> answers strictly in structured verdicts (<code class="font-mono bg-[var(--paper-dim)] px-1 border border-[var(--ink)] text-xs">yes</code>, <code class="font-mono bg-[var(--paper-dim)] px-1 border border-[var(--ink)] text-xs">no</code>, <code class="font-mono bg-[var(--paper-dim)] px-1 border border-[var(--ink)] text-xs">sometimes</code>, or <code class="font-mono bg-[var(--paper-dim)] px-1 border border-[var(--ink)] text-xs">unsure</code>) alongside confidence telemetry and playful facial reactions.
+              </p>
+              <p class="text-base leading-relaxed text-[var(--ink-soft)] mt-3">
+                Built with a zero-backend <strong>Bring Your Own Key (BYOK)</strong> architecture using modular HTML5, CSS3 (<strong>Zerotsudios UI</strong>), and Vanilla ES6+ JavaScript (<code class="font-mono text-xs">js/ai.js</code>, <code class="font-mono text-xs">js/avatar.js</code>, <code class="font-mono text-xs">js/game.js</code>), the entire app runs locally in the browser and persists provider preferences, independent API keys, and optional player profiles inside <code class="font-mono text-xs">localStorage</code>.
+              </p>
+            </div>
+
+            <!-- Section 2: Interface Showcase -->
+            <div class="panel p-8 shadow-[4px_4px_0_var(--ink)]">
+              <div class="flex items-center gap-3 mb-4 pb-3 border-b border-[var(--ink)]">
+                <span class="tag-purple text-xs font-mono font-bold uppercase">02 / Visuals</span>
+                <h2 class="font-display uppercase text-2xl">Interface Showcase</h2>
+              </div>
+              <p class="text-base leading-relaxed text-[var(--ink-soft)] mb-6">
+                Core UI views captured directly from the local app: preset &amp; AI-synthesized deck selection and the multi-provider BYOK settings console.
+              </p>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="border-[1.5px] border-[var(--ink)] bg-[var(--paper-dim)] flex flex-col">
+                  <div class="px-3 py-2 border-b-[1.5px] border-[var(--ink)] bg-[var(--ink)] text-white font-mono text-[10px] uppercase tracking-wider font-bold">
+                    FIG 02 // Deck Selection &amp; Custom Theme Synthesizer
+                  </div>
+                  <div class="bg-[#0A0812] overflow-hidden aspect-[16/10] border-b border-[var(--ink)]">
+                    <img
+                      src="/assets/headsup-deck-Bl4W5ecy.png"
+                      alt="Heads-Up // Oracle Deck Selection and Custom Theme Synthesizer Modal"
+                      class="w-full h-full object-cover object-center cursor-zoom-in hover:scale-105 transition-transform duration-300"
+                      data-lightbox
+                      data-caption="FIG 02 // DECK SELECTION — 5 BUILT-IN CATEGORIES (75 ITEMS), SURPRISE ME WILDCARD &amp; ON-THE-FLY CUSTOM THEME SYNTHESIZER"
+                    />
+                  </div>
+                  <p class="p-3.5 text-xs leading-relaxed text-[var(--ink-soft)]">
+                    5 curated built-in decks (75 items across <strong>Celebrities</strong>, <strong>Animals</strong>, <strong>Countries</strong>, <strong>Food &amp; Drink</strong>, and <strong>Objects</strong>), a <em>Surprise Me</em> wildcard mode, plus free-form <strong>Custom Theme</strong> synthesis generated on the fly by the active LLM.
+                  </p>
+                </div>
+
+                <div class="border-[1.5px] border-[var(--ink)] bg-[var(--paper-dim)] flex flex-col">
+                  <div class="px-3 py-2 border-b-[1.5px] border-[var(--ink)] bg-[var(--ink)] text-white font-mono text-[10px] uppercase tracking-wider font-bold">
+                    FIG 03 // Multi-Provider BYOK AI Configuration
+                  </div>
+                  <div class="bg-[#0A0812] overflow-hidden aspect-[16/10] border-b border-[var(--ink)]">
+                    <img
+                      src="/assets/headsup-settings-DBknMcU-.png"
+                      alt="Heads-Up // Oracle Multi-Provider AI Settings Modal"
+                      class="w-full h-full object-cover object-center cursor-zoom-in hover:scale-105 transition-transform duration-300"
+                      data-lightbox
+                      data-caption="FIG 03 // AI ENGINE CONFIGURATION — GROQ LPU &amp; GOOGLE GEMINI KEY MANAGEMENT, MODEL PICKER &amp; 8-BIT SFX TOGGLE"
+                    />
+                  </div>
+                  <p class="p-3.5 text-xs leading-relaxed text-[var(--ink-soft)]">
+                    Independent <strong>Groq LPU</strong> &amp; <strong>Google Gemini</strong> API key storage, live model list refresh, in-browser <em>Test Active Provider Key</em> diagnostics, configurable 15s request timeout, and Web Audio 8-bit SFX toggle.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 3: Technical Challenges -->
+            <div class="panel p-8 shadow-[4px_4px_0_var(--ink)]">
+              <div class="flex items-center gap-3 mb-4 pb-3 border-b border-[var(--ink)]">
+                <span class="tag-orange text-xs font-mono font-bold uppercase">03 / Challenges</span>
+                <h2 class="font-display uppercase text-2xl">Engineering Hurdles</h2>
+              </div>
+              <p class="text-base leading-relaxed text-[var(--ink-soft)] mb-4">
+                Turning a free-form conversational LLM into a reliable, cheat-proof 20-Questions gamekeeper purely inside the browser presented four distinct engineering hurdles:
+              </p>
+              <div class="space-y-3 font-mono text-xs uppercase">
+                <div class="p-3 bg-[var(--paper-dim)] border border-[var(--ink)] flex items-start gap-2.5">
+                  <span class="text-[var(--blood)] font-bold">▶</span>
+                  <span><strong>Preventing Secret Leakage &amp; Unstructured Replies:</strong> Free-form LLM prose easily leaks hints or breaks game pacing; solved via strict JSON response schemas (<code class="bg-white px-1 border border-[var(--ink)]">answer</code>, <code class="bg-white px-1 border border-[var(--ink)]">confidence</code>, <code class="bg-white px-1 border border-[var(--ink)]">reaction</code>) paired with resilient regex fallback extraction.</span>
+                </div>
+                <div class="p-3 bg-[var(--paper-dim)] border border-[var(--ink)] flex items-start gap-2.5">
+                  <span class="text-[var(--blood)] font-bold">▶</span>
+                  <span><strong>Fiction vs. Reality &amp; Homonym Disambiguation:</strong> Players ask both real-world existence questions (<em>"Am I real?"</em>, <em>"Am I an actor?"</em>) and in-universe canon questions (<em>"Am I human?"</em>, <em>"Do I have powers?"</em>), plus homonyms like <em>"Mercury"</em> (planet vs. element vs. god).</span>
+                </div>
+                <div class="p-3 bg-[var(--paper-dim)] border border-[var(--ink)] flex items-start gap-2.5">
+                  <span class="text-[var(--blood)] font-bold">▶</span>
+                  <span><strong>Two-Way Relational Perspective:</strong> Classic <em>"Am I..."</em> questions evaluate the forehead secret, whereas relational party questions (<em>"Would I like this food?"</em>, <em>"Is this famous in my country?"</em>) compare the human player against the secret.</span>
+                </div>
+                <div class="p-3 bg-[var(--paper-dim)] border border-[var(--ink)] flex items-start gap-2.5">
+                  <span class="text-[var(--blood)] font-bold">▶</span>
+                  <span><strong>Sub-Second UX Without a Backend:</strong> Maintaining ~200ms turn latency via Groq LPU, tolerating <code class="bg-white px-1 border border-[var(--ink)]">file://</code> CORS/offline play with a bundled dictionary fallback, and synthesizing all SFX and avatar animations with zero external assets.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 4: Architecture & Solution -->
+            <div class="panel p-8 shadow-[4px_4px_0_var(--ink)]">
+              <div class="flex items-center gap-3 mb-4 pb-3 border-b border-[var(--ink)]">
+                <span class="tag-teal text-xs font-mono font-bold uppercase">04 / Architecture</span>
+                <h2 class="font-display uppercase text-2xl">Prompt Engineering, Mascot &amp; Game Systems</h2>
+              </div>
+              <p class="text-base leading-relaxed text-[var(--ink-soft)]">
+                Each module separates AI orchestration (<code class="font-mono text-xs">js/ai.js</code>), mascot state rendering (<code class="font-mono text-xs">js/avatar.js</code>), and arcade loop/audio synthesis (<code class="font-mono text-xs">js/game.js</code>) without build tools or server dependencies.
+              </p>
+
+              <div class="mt-6 border-t border-[var(--ink)] pt-5 space-y-5">
+                <h3 class="font-display uppercase text-xl text-[var(--ink)]">1. Multi-Provider Structured Protocol &amp; Ontological Taxonomy</h3>
+                <p class="text-sm leading-relaxed text-[var(--ink-soft)]">
+                  Routes requests to <strong>Groq LPU</strong> (<code class="font-mono text-xs">openai/gpt-oss-20b</code> / <code class="font-mono text-xs">120b</code>) or <strong>Google Gemini</strong> with a live 15s timeout countdown. Every secret carries a 10-type ontological taxonomy (<code class="font-mono text-xs">real_person</code>, <code class="font-mono text-xs">fictional_character</code>, <code class="font-mono text-xs">mythological_entity</code>, <code class="font-mono text-xs">living_organism</code>, <code class="font-mono text-xs">geography</code>, <code class="font-mono text-xs">fictional_location</code>, <code class="font-mono text-xs">inanimate_object</code>, <code class="font-mono text-xs">fictional_object</code>, <code class="font-mono text-xs">media_or_brand</code>, <code class="font-mono text-xs">concept_or_event</code>) and internal context anchors to enforce Fiction-vs-Reality canon rules, actor-vs-character separation, and homonym locking.
+                </p>
+                <p class="text-sm leading-relaxed text-[var(--ink-soft)]">
+                  A <strong>Two-Way Perspective Split</strong> routes single-subject questions to the secret while mapping relational questions (<em>"this/it/this person"</em> vs. <em>"I/my"</em>) to the optional local <strong>Player Profile</strong> (<code class="font-mono text-xs">name</code>, <code class="font-mono text-xs">age</code>, <code class="font-mono text-xs">gender</code>, <code class="font-mono text-xs">country</code>, <code class="font-mono text-xs">preferences</code>) or cultural consensus fallback.
+                </p>
+
+                <!-- Strict JSON Schema Block -->
+                <div class="p-4 bg-[var(--paper-dim)] border border-[var(--ink)] font-mono text-xs overflow-x-auto">
+                  <div class="text-[var(--ink-soft)] uppercase mb-1.5">// Strict Structured Output Contract (js/ai.js)</div>
+                  <div class="text-[var(--ink)] font-bold leading-relaxed">
+                    {<br />
+                    &nbsp;&nbsp;"answer": "yes" | "no" | "sometimes" | "unsure",<br />
+                    &nbsp;&nbsp;"confidence": "high" | "low",<br />
+                    &nbsp;&nbsp;"reaction": "neutral" | "laugh" | "blush" | "shocked" | "smug" | "side-eye"<br />
+                    }
+                  </div>
+                </div>
+
+                <h3 class="font-display uppercase text-xl text-[var(--ink)] pt-2">2. Reactive SVG Mascot (ORACLE-ZERO) &amp; Web Audio 8-Bit SFX</h3>
+                <p class="text-sm leading-relaxed text-[var(--ink-soft)]">
+                  <code class="font-mono bg-[var(--paper-dim)] px-1.5 py-0.5 border border-[var(--ink)] text-xs">OracleAvatar</code> drives an inline SVG face with <strong>14+ animated states</strong>: idle breathing/blinking, thinking darting pupils, confident/hesitant Yes &amp; No, confused <code class="font-mono text-xs">?</code>, victory stars, defeat <code class="font-mono text-xs">X</code>, Satellite Intel mode, and 5 Party Banter reactions (<code class="font-mono text-xs">laugh</code>, <code class="font-mono text-xs">blush</code>, <code class="font-mono text-xs">shocked</code>, <code class="font-mono text-xs">smug</code>, <code class="font-mono text-xs">side-eye</code>), paired with a live confidence gauge and millisecond latency readout. All clicks, chimes, buzzers, intel pings, and victory fanfares are synthesized live via the <strong>Web Audio API</strong>.
+                </p>
+
+                <h3 class="font-display uppercase text-xl text-[var(--ink)] pt-2">3. Dynamic Secret Synthesizer, Evidence Dossier &amp; Arcade Scoring</h3>
+                <p class="text-sm leading-relaxed text-[var(--ink-soft)]">
+                  Zero-shot secret generation synthesizes <code class="font-mono text-xs">name</code>, <code class="font-mono text-xs">category</code>, <code class="font-mono text-xs">difficulty</code>, <code class="font-mono text-xs">aliases</code>, <code class="font-mono text-xs">type</code>, and <code class="font-mono text-xs">hints</code> for any user-supplied theme with <code class="font-mono text-xs">sessionPlayedSecrets</code> anti-repetition, backed by the 75-item / 5-category offline dictionary (<code class="font-mono text-xs">data/words.json</code>) and alias/fuzzy guess matching. Players can toggle between the live <strong>Inquiry Feed</strong> and an auto-sorted <strong>Evidence Dossier</strong>, request a one-time <strong>📡 INTEL (-2Q)</strong> cryptic clue aware of confirmed &amp; ruled-out traits, and earn a per-session <strong>Rank S–D</strong> arcade scorecard (<code class="font-mono text-xs">1000 base + remaining × 50 + speed bonus</code>).
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 5: Highlights & Metrics -->
+            <div class="panel p-8 shadow-[4px_4px_0_var(--ink)]">
+              <div class="flex items-center gap-3 mb-4 pb-3 border-b border-[var(--ink)]">
+                <span class="tag-purple text-xs font-mono font-bold uppercase">05 / Highlights</span>
+                <h2 class="font-display uppercase text-2xl">Key Capabilities &amp; Telemetry</h2>
+              </div>
+
+              <!-- Stat Metric Grid -->
+              <div class="grid sm:grid-cols-3 gap-4 my-6">
+                <div class="p-5 bg-[var(--card)] border-[1.5px] border-[var(--ink)] shadow-[3px_3px_0_var(--ink)] text-center">
+                  <div class="font-display text-4xl text-[var(--blood)]">~200ms</div>
+                  <div class="font-mono text-[10px] uppercase tracking-wider font-bold mt-1 text-[var(--ink-soft)]">
+                    Groq LPU Response
+                  </div>
+                </div>
+
+                <div class="p-5 bg-[var(--card)] border-[1.5px] border-[var(--ink)] shadow-[3px_3px_0_var(--ink)] text-center">
+                  <div class="font-display text-4xl text-[var(--teal)]">14+</div>
+                  <div class="font-mono text-[10px] uppercase tracking-wider font-bold mt-1 text-[var(--ink-soft)]">
+                    Reactive SVG States
+                  </div>
+                </div>
+
+                <div class="p-5 bg-[var(--card)] border-[1.5px] border-[var(--ink)] shadow-[3px_3px_0_var(--ink)] text-center">
+                  <div class="font-display text-4xl text-[var(--purple)]">Zero</div>
+                  <div class="font-mono text-[10px] uppercase tracking-wider font-bold mt-1 text-[var(--ink-soft)]">
+                    Backend Servers Needed
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-base leading-relaxed text-[var(--ink-soft)]">
+                Built purely on open web standards with Zerotsudios' neobrutalist visual language, Heads-Up // Oracle delivers fast party-game banter, consistent factual &amp; canon disambiguation, and rich arcade feedback without any server infrastructure or asset bloat.
+              </p>
+            </div>
+
+          </div>
+
+          <!-- Right Column: System Dossier Sidebar -->
+          <aside class="panel p-6 sm:p-8 shadow-[6px_6px_0_var(--ink)] sticky top-24 space-y-6">
+            <div class="border-b border-[var(--ink)] pb-3">
+              <span class="tag-blood text-[10px] font-mono font-bold uppercase">Specification Dossier</span>
+              <h3 class="font-display uppercase text-2xl mt-1">Project Meta</h3>
+            </div>
+
+            <!-- Role & Timeline -->
+            <div class="grid grid-cols-2 gap-4 font-mono text-xs uppercase">
+              <div>
+                <span class="text-[var(--ink-soft)]">Role</span><br />
+                <span class="font-bold text-[var(--ink)]">Fullstack / AI Developer</span>
+              </div>
+              <div>
+                <span class="text-[var(--ink-soft)]">Timeline</span><br />
+                <span class="font-bold text-[var(--ink)]">2026 Active (v0.5)</span>
+              </div>
+            </div>
+
+            <!-- Domain & Status -->
+            <div class="font-mono text-xs uppercase border-t border-[var(--ink)] pt-4 space-y-3">
+              <div>
+                <span class="text-[var(--ink-soft)]">Domain</span><br />
+                <span class="font-bold text-[var(--ink)]">Browser Party Game // Applied LLM</span>
+              </div>
+              <div>
+                <span class="text-[var(--ink-soft)]">Status</span><br />
+                <span class="font-bold text-[var(--ink)]">Local Browser App (Not Hosted Yet)</span>
+              </div>
+            </div>
+
+            <!-- Tech Loadout Chips -->
+            <div class="border-t border-[var(--ink)] pt-4">
+              <span class="font-mono text-xs uppercase tracking-widest text-[var(--ink-soft)] font-bold block mb-3">
+                Technologies Used
+              </span>
+              <div class="grid grid-cols-2 gap-2">
+                <div class="chip !p-2 !text-[11px]"><span class="chip-dot !w-5 !h-5 !text-[8px]" style="background:var(--blood);">JS</span>Vanilla ES6+</div>
+                <div class="chip !p-2 !text-[11px]"><span class="chip-dot !w-5 !h-5 !text-[8px]" style="background:var(--purple);">GQ</span>Groq LPU API</div>
+                <div class="chip !p-2 !text-[11px]"><span class="chip-dot !w-5 !h-5 !text-[8px]" style="background:var(--teal);">GM</span>Gemini API</div>
+                <div class="chip !p-2 !text-[11px]"><span class="chip-dot !w-5 !h-5 !text-[8px]" style="background:var(--orange);">WA</span>Web Audio / SVG</div>
+              </div>
+            </div>
+
+            <!-- Deliverables Checklist -->
+            <div class="border-t border-[var(--ink)] pt-4">
+              <span class="font-mono text-xs uppercase tracking-widest text-[var(--ink-soft)] font-bold block mb-2">
+                Deliverables
+              </span>
+              <ul class="font-mono text-xs uppercase text-[var(--ink-soft)] space-y-1.5">
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Multi-Provider AI Engine</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> ORACLE-ZERO SVG Mascot</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Dynamic Secret Synthesizer</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Fiction-vs-Reality Prompting</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Evidence Dossier &amp; Intel Clues</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Web Audio 8-Bit SFX &amp; Scoring</li>
+              </ul>
+            </div>
+
+            <!-- Not Hosted Callout & GitHub CTA (No Live Link) -->
+            <div class="border-t border-[var(--ink)] pt-4 space-y-3">
+              <div class="p-3.5 bg-[var(--paper-dim)] border border-[var(--ink)] font-mono text-[11px] leading-relaxed">
+                <span class="font-bold text-[var(--ink)] uppercase block mb-1">
+                  ● LOCAL BROWSER APP — NOT ONLINE YET
+                </span>
+                <span class="text-[var(--ink-soft)]">
+                  Currently runs locally as a zero-backend static web app — live deployment coming later.
+                </span>
+              </div>
+              <a
+                href="https://github.com/ZEROTSUDIO/Heads-up"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-solid w-full justify-center !py-3 !text-xs text-center"
+              >
+                View GitHub Repo ↗
+              </a>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- ══════════ NEXT / PREV PROJECT FOOTER ══════════ -->
+      <section class="max-w-6xl mx-auto px-6 md:px-10 mt-20 pt-10 border-t-[1.5px] border-[var(--ink)]">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div class="text-left w-full sm:w-auto">
+            <span class="font-mono text-[10px] text-[var(--ink-soft)] uppercase tracking-widest block mb-1">
+              Previous Entry
+            </span>
+            <a href="invs-case-study.html" class="font-mono text-xs font-bold uppercase text-[var(--ink)] hover:text-[var(--blood)] transition-colors">
+              ← INVS Studio Custom Case Study
+            </a>
+          </div>
+
+          <div class="text-right w-full sm:w-auto">
+            <span class="font-mono text-[10px] text-[var(--blood)] uppercase tracking-widest block mb-1">
+              All Projects
+            </span>
+            <a
+              href="index.html#projects"
+              class="font-display uppercase text-xl hover:text-[var(--blood)] transition-colors"
+            >
+              Move List Overview →
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ══════════ FOOTER ══════════ -->
+    <footer class="max-w-6xl mx-auto px-6 md:px-10 pb-12 pt-6 border-t-[1.5px] border-[var(--ink)] flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="font-mono text-[11px] uppercase tracking-widest text-[var(--ink-soft)]">
+        © 2026 Zerotsudios — Built with ink, paper, and code.
+      </p>
+      <p class="font-mono text-[11px] uppercase tracking-widest text-[var(--ink-soft)]">
+        Magelang, Indonesia
+      </p>
+    </footer>
+
+    <!-- ══════════ LIGHTBOX MODAL ══════════ -->
+    <div
+      id="lightboxModal"
+      class="fixed inset-0 z-[100] hidden items-center justify-center bg-[#0A090D]/90 p-4 sm:p-8"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Screenshot preview"
+    >
+      <div class="relative w-full max-w-5xl max-h-[90vh] flex flex-col bg-[var(--paper)] border-2 border-[var(--ink)] shadow-[8px_8px_0_var(--purple)]">
+        <div class="flex items-center justify-between gap-4 px-4 py-2.5 bg-[var(--ink)] text-white border-b border-[var(--ink)]">
+          <span id="lightboxCaption" class="font-mono text-[10px] sm:text-xs uppercase tracking-wider truncate">
+            Screenshot Preview
+          </span>
+          <button
+            type="button"
+            id="lightboxClose"
+            class="font-mono text-xs font-bold uppercase px-2.5 py-1 bg-[var(--purple-light)] text-[#0A090D] border border-[#0A090D] hover:bg-white transition-colors cursor-pointer shrink-0"
+            aria-label="Close preview"
+          >
+            Close [ESC]
+          </button>
+        </div>
+        <div class="overflow-auto p-3 sm:p-4 bg-[#141210] flex-1">
+          <img
+            id="lightboxImg"
+            src=""
+            alt="Full resolution screenshot"
+            class="w-full h-auto mx-auto block border border-[var(--ink)]"
+          />
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const modal = document.getElementById('lightboxModal');
+        const modalImg = document.getElementById('lightboxImg');
+        const modalCaption = document.getElementById('lightboxCaption');
+        const closeBtn = document.getElementById('lightboxClose');
+
+        function openLightbox(imgEl) {
+          if (!imgEl) return;
+          modalImg.src = imgEl.currentSrc || imgEl.src;
+          modalImg.alt = imgEl.alt || 'Screenshot preview';
+          modalCaption.textContent = imgEl.dataset.caption || imgEl.alt || 'Screenshot Preview';
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          modalImg.src = '';
+          document.body.style.overflow = '';
+        }
+
+        document.querySelectorAll('[data-lightbox]').forEach((img) => {
+          img.addEventListener('click', () => openLightbox(img));
+        });
+
+        closeBtn.addEventListener('click', closeLightbox);
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeLightbox();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+            closeLightbox();
+          }
+        });
+      })();
+    </script>
+
+  </body>
+</html>
